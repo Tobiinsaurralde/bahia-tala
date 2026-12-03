@@ -7,7 +7,6 @@ const nextConfig: NextConfig = {
   ...(githubPages
     ? {
         output: "export" as const,
-        distDir: ".next-pages",
         basePath: "/bahia-tala",
         trailingSlash: true,
         images: { unoptimized: true },
