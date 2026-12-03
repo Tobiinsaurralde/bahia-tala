@@ -1,0 +1,7 @@
+/* Bahía: el mundo del logo. Clases con prefijo bahia- porque el CSS es global. */
+
+/* Las rayas del horizonte del sol del logo, como borde. */
+.bahia-horizonte {
+  height: 18px;
+  background: repeating-linear-gradient(to bottom, var(--peach) 0 3px, transparent 3px 7px);
+}

@@ -1,0 +1,42 @@
+/* Lo que entra al pedido, en las dos marcas. Clases con prefijo pedido- porque el CSS es global. */
+
+.pedido-pop {
+  animation: pedido-pop 280ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@keyframes pedido-pop {
+  from {
+    opacity: 0;
+    scale: 0.92;
+    translate: 0 6px;
+  }
+}
+
+.pedido-tilde {
+  animation: pedido-tilde 260ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+@keyframes pedido-tilde {
+  from {
+    scale: 0.4;
+    rotate: -18deg;
+  }
+}
+
+.pedido-late {
+  animation: pedido-late 340ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes pedido-late {
+  35% {
+    scale: 1.22;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pedido-pop,
+  .pedido-tilde,
+  .pedido-late {
+    animation: none;
+  }
+}

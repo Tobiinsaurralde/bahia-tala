@@ -1,0 +1,7 @@
+/* Tala: el mundo del tablero de marca. Clases con prefijo tala- porque el CSS es global. */
+
+/* El damero azul y blanco del food truck: dos filas de cuadros de 10px. */
+.tala-damero {
+  height: 20px;
+  background: repeating-conic-gradient(var(--cobalt) 0 25%, #fff 0 50%) 0 0 / 20px 20px;
+}
